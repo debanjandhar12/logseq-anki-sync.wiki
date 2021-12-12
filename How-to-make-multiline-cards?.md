@@ -14,7 +14,8 @@ What is the capital of Japan? #card
 
 The direction of the card can also be specified by:
 (i) using the tags: `#forward`, `#reversed`, `#bidirectional`
-(ii) using the direction property `direction:: ->`, `direction:: <-`, `direction:: <->`
+(ii) using the direction property `direction:: ->`, `direction:: <-`, `direction:: <->`.
+
 **Example 2**
 ```md
 What is the capital of Japan? #card #bidirectional
