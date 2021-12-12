@@ -3,7 +3,7 @@ In those cases we can use the replacecloze property.
 
 # (a) replacecloze Property
 The replacecloze property takes a sequence of strings and regex as input and converts the matching values in the block to clozes.
-Although, the sequence needs not to be wrapped by quotes (`"`), it is recommended to do so as logseq will recognize it as a page otherwise.
+Although, the sequence needs not to be wrapped by quotes (`"`), it is however recommended to do so as logseq will recognize it as a page otherwise.
 
 **Example 1**
 ```md
