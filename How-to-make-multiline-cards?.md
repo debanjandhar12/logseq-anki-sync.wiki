@@ -27,7 +27,7 @@ What is the capital of Japan? #card #bidirectional
       <img alt="MultilineCardTut2.gif" width="640px" src="https://user-images.githubusercontent.com/49021233/145706852-b509d971-28eb-41cb-80fd-4292f46ddf70.gif" />
 </p>
 
-# (a) Using #flashcard tag
+# (b) Using #flashcard tag
 **Example 1**
 ```md
 What is the capital of Japan? #flashcard
