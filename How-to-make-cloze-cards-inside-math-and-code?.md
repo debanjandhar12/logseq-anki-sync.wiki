@@ -6,10 +6,9 @@ The replacecloze property takes a sequence of strings and regex as input and con
 Although, the sequence needs not to be wrapped by quotes (`"`), it is recommended to do so as logseq will recognize it as a page otherwise.
 **Example 1**
 ```md
-replacecloze:: " 'a^{2}+b^{2}', /(c\^2|c )/gi "
+replacecloze:: " '\sqrt{ a^{2}+b^{2} }' "
 The Pythagorean theorem is
-$$c =\sqrt{ a^{2}+b^{2} }$$
-$$c^2= a^{2}+b^{2}$$
+$$c=\sqrt{ a^{2}+b^{2} }$$
 ```
 <p align="center">
       <img alt="ReplaceClozeTut1.gif" width="640px" src="https://user-images.githubusercontent.com/49021233/145706370-46c4ee29-c0bd-42cd-a51b-3fcbc8fe4f8e.gif" />
@@ -17,9 +16,10 @@ $$c^2= a^{2}+b^{2}$$
 
 **Example 2**
 ```md
-replacecloze:: " '\sqrt{ a^{2}+b^{2} }' "
+replacecloze:: " 'a^{2}+b^{2}', /(c\^2|c )/gi "
 The Pythagorean theorem is
-$$c=\sqrt{ a^{2}+b^{2} }$$
+$$c =\sqrt{ a^{2}+b^{2} }$$
+$$c^2= a^{2}+b^{2}$$
 ```
 <p align="center">
       <img alt="ReplaceClozeTut2.gif" width="640px" src="https://user-images.githubusercontent.com/49021233/145706374-42d48070-c7f3-4163-b39c-0f41b116e784.gif" />
