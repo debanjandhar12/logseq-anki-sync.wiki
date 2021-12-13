@@ -8,6 +8,8 @@
 
 - [[How to set or change the deck for cards?]]
 
+- [[How to add extra details to card?]]
+
 **Developer Documentation**
 
 - [[Compiling Instructions]]
