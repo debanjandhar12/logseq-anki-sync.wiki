@@ -8,7 +8,7 @@ Steps:
       <img alt="CustomCSSTut1.gif" width="640px" src="https://user-images.githubusercontent.com/49021233/150650430-9785f154-b755-4aff-8e18-b1cbb61e6e82.gif" />
 </p>
 
-> :warning: There are several differences in structure of output html for anki, and hence directing pasting your logseq's custom.css will not work.
+> :warning: There are several differences in structure of output html for anki, and hence directing pasting your logseq's custom.css will not always work.
 
 > ℹ️ : Read https://github.com/debanjandhar12/logseq-anki-sync/issues/6 for some anki custom css examples.
 
