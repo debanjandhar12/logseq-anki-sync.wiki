@@ -10,6 +10,7 @@
 - The above means that md/org needs to be converted to HTML. This is done by [mldoc](https://github.com/logseq/mldoc). This is the same parser over which logseq renderer is build. 
 
   NB: The logseq renderer builds over mldocs using mldocs's json output as a base. However, logseq anki sync plugin uses mldocs's export function as base along with hacky tricks to generate output html.
+- The files `logseq_anki_sync_back.css`,`logseq_anki_sync_back.js`, `logseq_anki_sync_front.css`,`logseq_anki_sync_front.js`, `logseq_anki_sync_back.css`,`logseq_anki_sync_back.js` are overwritten with every sync operation.
 
 ### For devs???
 - New logseq anki sync card type can be added by extending Block class.
