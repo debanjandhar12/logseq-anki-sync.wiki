@@ -11,5 +11,5 @@ Antihyperlipidemics is used in the prevention of: #card #incremental
     Hypercholesterolemia
     ```
 <p align="center">
-      <img alt="CustomCSSTut1.gif" width="640px" src="https://user-images.githubusercontent.com/49021233/150653793-b7573549-6603-42b2-aab8-dac177407b38.gif" />
+      <img alt="IncrementalTut1.gif" width="640px" src="https://user-images.githubusercontent.com/49021233/150667363-7a242c33-7f5e-47c4-88e1-56c1dd0aefd8.gif" />
 </p>
