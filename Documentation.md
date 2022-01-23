@@ -18,3 +18,5 @@
 **Developer Documentation**
 
 - [[Compiling Instructions]]
+
+- [[Structure of this Plugin]]
