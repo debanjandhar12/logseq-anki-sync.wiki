@@ -11,3 +11,5 @@ The capital of Japan is {{cloze Tokyo}}.
 <p align="center">
       <img alt="DeckTut1.gif" width="640px" src="https://user-images.githubusercontent.com/49021233/145707349-632ff6ae-4f11-43d6-a04b-3e1e35bfd18c.gif" />
 </p>
+
+> Nested decks be specified in deck property of pages and blocks by using the / or :: character as separator. https://github.com/debanjandhar12/logseq-anki-sync/releases/tag/v2.2.0
