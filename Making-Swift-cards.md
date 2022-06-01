@@ -1,4 +1,4 @@
-Single-block swift cards are very easy to create (hence "swift") and meant to be used for learning description or characteristics of a topic. It is highly recommended to use it with the option `includeParentContent` enabled (disabled by default, go to plugin settings to enable).
+Swift cards are very easy to create (hence "swift") and meant to be used for learning description or characteristics of a topic. It is highly recommended to use it with the option `includeParentContent` enabled (disabled by default, go to plugin settings to enable).
 
 They can be created with the syntax: `:->` or `:<-` or `:<->`. The direction of arrow denote the direction of test.
 
