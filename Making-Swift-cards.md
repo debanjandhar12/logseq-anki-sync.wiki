@@ -7,10 +7,10 @@ They can be created with the syntax: `:->` or `:<-` or `:<->`. The direction of 
 Tuberculosis 
 ```
 - ```md
-Description :-> It is a potentially serious infectious disease that mainly affects the lungs. 
+  Description :-> It is a potentially serious infectious disease that mainly affects the lungs. 
     ```
 - ```md
-Symptoms :-> pain in the chest, chronic cough, fatigue, fever, loss of appetite
+  Symptoms :-> pain in the chest, chronic cough, fatigue, fever, loss of appetite
     ```
 
 **Example 2**
