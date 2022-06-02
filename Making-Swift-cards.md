@@ -12,6 +12,10 @@ Tuberculosis
 - ```md
   Symptoms :-> pain in the chest, chronic cough, fatigue, fever, loss of appetite
     ```
+<p align="center">
+      <img alt="SwiftTut1.gif" width="640px" src="https://user-images.githubusercontent.com/49021233/171668494-0778d024-9a61-40ab-9be5-e21a30591b64.gif" />
+</p>
+
 
 **Example 2**
 ```md
