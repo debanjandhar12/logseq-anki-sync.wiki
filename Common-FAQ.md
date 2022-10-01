@@ -6,7 +6,7 @@
 </details>
 <details>
  <summary>How does auto deletion work?</summary>
-   First, each card created by the plugin in anki is marked as "created by plugin from this graph". A card is marked as "created by plugin" if it contains the by using the <code>${graphName}Model</code> identifier as model name. <br />
+   First, each card created by the plugin in anki is marked as "created by plugin from this graph". A card is marked as "created by plugin" if the Note Type of the card is <code>${graphName}Model</code>. In other words, any card which has a Note Type <code>${graphName}Model</code> is deemed "created by plugin from this graph". <br />
    Now, if a card is marked "created by plugin from this graph" but it is not available in the current graph, then the card is deleted.
 </details>
 <details>
