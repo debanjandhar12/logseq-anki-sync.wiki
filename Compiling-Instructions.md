@@ -1,3 +1,3 @@
-- Ensure yarn is installed. `npm install -g yarn`
+- Ensure yarn v1 is installed. `npm install -g yarn`
 - Install dependencies `yarn install`.
 - Run `yarn run build`. 
